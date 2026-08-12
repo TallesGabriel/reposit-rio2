@@ -1,0 +1,22 @@
+#batata {
+    color:crimson;
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: start;
+    height:100vh;
+}
+.pao    {
+    color: rgba(134, 5, 255, 0.89);
+    border-color:violet;
+    border-width: 5px;
+    border-style:groove;
+    font-size: 55px;
+    height: 100vh;
+    background-position: 100vh;
+    
+}
+h2  {
+    justify-content:
+
+}
